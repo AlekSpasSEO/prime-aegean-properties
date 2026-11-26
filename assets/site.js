@@ -315,28 +315,138 @@ if (filters) {
 const dialog = document.querySelector('.lightbox');
 if (dialog) {
   const photos = JSON.parse(document.querySelector('#photo-data').textContent);
-  const img = dialog.querySelector('img');
-  const caption = dialog.querySelector('figcaption');
+  const overview = dialog.querySelector('[data-gallery-overview]');
+  const grid = dialog.querySelector('[data-gallery-grid]');
+  const slide = dialog.querySelector('[data-gallery-slide]');
+  const image = dialog.querySelector('[data-gallery-image]');
+  const caption = slide.querySelector('figcaption');
   const counter = dialog.querySelector('#photo-counter');
+  const title = dialog.querySelector('#gallery-dialog-title');
+  const allButton = dialog.querySelector('[data-gallery-all]');
+  const coverButton = document.querySelector('.gallery-cover');
+  const gridButtons = [];
   let current = 0;
   let opener;
-  function show(index) {
+  let suppressCloseHistory = false;
+  let scrollLock;
+  function lockDocument() {
+    if (scrollLock) return;
+    const properties = ['position','top','left','right','width','overflow'];
+    scrollLock = {
+      x:window.scrollX,y:window.scrollY,
+      styles:properties.map(name=>[name,document.body.style.getPropertyValue(name),document.body.style.getPropertyPriority(name)])
+    };
+    document.documentElement.classList.add('gallery-is-open');
+    Object.assign(document.body.style,{
+      position:'fixed',top:-scrollLock.y+'px',left:-scrollLock.x+'px',right:'0',width:'100%',overflow:'hidden'
+    });
+  }
+  function unlockDocument() {
+    if (!scrollLock) return;
+    const saved = scrollLock;
+    scrollLock = null;
+    for (const [name,value,priority] of saved.styles) {
+      if (value) document.body.style.setProperty(name,value,priority);
+      else document.body.style.removeProperty(name);
+    }
+    document.documentElement.classList.remove('gallery-is-open');
+    window.scrollTo({left:saved.x,top:saved.y,behavior:'instant'});
+  }
+  function show(index,focus=false) {
     current = (index + photos.length) % photos.length;
     const photo = photos[current];
-    img.src = photo.src;
-    img.alt = photo.alt;
+    image.src = photo.src;
+    image.alt = photo.alt;
     caption.textContent = photo.alt;
     counter.textContent = 'Photo '+(current+1)+' of '+photos.length;
+    overview.hidden = true;
+    slide.hidden = false;
+    if (focus) allButton.focus();
   }
-  function open(button,index) { opener=button; show(index); dialog.showModal(); }
-  document.querySelector('[data-gallery-open]').addEventListener('click',e=>open(e.currentTarget,0));
-  document.querySelectorAll('[data-photo-index]').forEach(button=>button.addEventListener('click',()=>open(button,Number(button.dataset.photoIndex))));
+  function showOverview(returnToPhoto=false) {
+    slide.hidden = true;
+    overview.hidden = false;
+    if (returnToPhoto) {
+      gridButtons[current]?.focus({preventScroll:true});
+      gridButtons[current]?.scrollIntoView({block:'nearest'});
+    } else {
+      dialog.querySelector('.lightbox-body').scrollTop = 0;
+      title.focus({preventScroll:true});
+    }
+  }
+  function prepareOverview() {
+    if (gridButtons.length) return;
+    // No hidden dialog image URLs are assigned until the buyer opens it.
+    const fragment = document.createDocumentFragment();
+    photos.forEach((photo,index)=>{
+      const item = document.createElement('li');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.gallerySelect = String(index);
+      button.setAttribute('aria-label','Enlarge photo '+(index+1)+' of '+photos.length+': '+photo.alt);
+      const thumbnail = document.createElement('img');
+      thumbnail.loading = 'lazy';
+      thumbnail.decoding = 'async';
+      thumbnail.alt = '';
+      thumbnail.src = photo.src;
+      const label = document.createElement('span');
+      label.textContent = 'Photo '+(index+1);
+      button.append(thumbnail,label);
+      button.addEventListener('click',()=>show(index,true));
+      item.append(button);
+      fragment.append(item);
+      gridButtons.push(button);
+    });
+    grid.append(fragment);
+  }
+  function openGallery(button,index=null,writeHistory=true) {
+    if (!photos.length) return;
+    if (!dialog.open) {
+      opener = button || coverButton;
+      prepareOverview();
+      lockDocument();
+      dialog.showModal();
+    }
+    if (writeHistory && location.hash !== '#photos') {
+      history.pushState({...history.state,propertyGallery:true},'','#photos');
+    }
+    if (index === null) showOverview();
+    else show(index,true);
+  }
+  document.querySelectorAll('[data-gallery-open]').forEach(button=>
+    button.addEventListener('click',()=>openGallery(button)));
+  document.querySelectorAll('[data-photo-index]').forEach(button=>
+    button.addEventListener('click',()=>openGallery(button,Number(button.dataset.photoIndex))));
   dialog.querySelector('[data-gallery-close]').addEventListener('click',()=>dialog.close());
+  allButton.addEventListener('click',()=>showOverview(true));
   dialog.querySelector('[data-gallery-prev]').addEventListener('click',()=>show(current-1));
   dialog.querySelector('[data-gallery-next]').addEventListener('click',()=>show(current+1));
-  dialog.addEventListener('close',()=>opener?.focus());
-  dialog.addEventListener('keydown',e=>{
-    if (e.key === 'ArrowLeft') { e.preventDefault(); show(current-1); }
-    if (e.key === 'ArrowRight') { e.preventDefault(); show(current+1); }
+  dialog.addEventListener('close',()=>{
+    unlockDocument();
+    if (!suppressCloseHistory && location.hash === '#photos') {
+      if (history.state?.propertyGallery) history.back();
+      else history.replaceState(history.state,'',location.pathname+location.search);
+    }
+    suppressCloseHistory = false;
+    if (opener?.isConnected) opener.focus({preventScroll:true});
   });
+  dialog.addEventListener('keydown',event=>{
+    if (slide.hidden) return;
+    const index = event.key === 'ArrowLeft' ? current-1
+      : event.key === 'ArrowRight' ? current+1
+      : event.key === 'Home' ? 0
+      : event.key === 'End' ? photos.length-1 : null;
+    if (index !== null) { event.preventDefault(); show(index); }
+  });
+  function syncGalleryWithLocation() {
+    if (location.hash === '#photos') {
+      if (!dialog.open) openGallery(null,null,false);
+    } else if (dialog.open) {
+      suppressCloseHistory = true;
+      dialog.close();
+    }
+  }
+  window.addEventListener('popstate',syncGalleryWithLocation);
+  window.addEventListener('hashchange',syncGalleryWithLocation);
+  syncGalleryWithLocation();
 }

@@ -17,7 +17,6 @@
 @media(min-width:591px){.hero{min-height:375px}.hero-copy{padding:clamp(1.55rem,3.85vw,3.75rem)}.hero-copy h1{font-size:clamp(2.2rem,4.35vw,4rem)}}
 @media(max-width:590px){.price-block{text-align:left}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-
 /* Greece Properties: Aegean blue, inventory and the buyer finder. */
 :root{--paper:#f5f8fa;--ink:#142c43;--muted:#4b6172;--teal:#145980;--deep:#123e60;--line:#d7e2ea;--soft:#e9f2f7;--gold:#a96a45}
 .preview-banner{background:#e5eff5}.brand-mark{background:var(--deep);color:#fff}.nav-contact{border-color:#9cb7ca}.nav-contact[aria-current]{background:var(--soft)}.nav-contact:hover,.button-secondary:hover{background:#dceaf3}.button:hover{background:#185b85}.button:disabled{background:#dceaf3}.button-secondary{background:white;border-color:#abc1cf;color:var(--deep)}.header-inner{gap:1.15rem}.header nav{gap:clamp(.75rem,2vw,1.75rem)}.hero{background:#e9f2f7}.hero-copy{padding:clamp(1.3rem,4.4vw,3.65rem)}.hero h1{line-height:1.04}.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.1rem;margin-top:1.3rem}.hero-actions .button{min-height:44px}.hero-photo{background:#cddde8}.hero-photo img{object-position:center 54%}.card-photo,.gallery{background:var(--line)}
@@ -306,3 +305,37 @@
   .hero-caption { max-width:calc(100% - 1.5rem); font-size:.68rem; }
 }
 @media(prefers-reduced-motion:reduce) { .category-photo img { transition:none; } }
+/* v12: a full-viewport overview with every photo, plus an enlarged slide. */
+.gallery{scroll-margin-top:1rem}
+.gallery-cover{display:block;position:relative;width:100%;height:100%;border:0;padding:0;background:transparent;text-align:left}
+.gallery-cover:focus-visible{outline-offset:-5px}
+.gallery-cover:hover img{filter:brightness(.94)}
+.gallery-cover-hint{position:absolute;top:1rem;right:1rem;display:inline-flex;align-items:center;gap:.45rem;background:#fff;color:var(--deep);font-weight:750;font-size:.85rem;padding:.5rem .7rem;border-radius:4px;box-shadow:0 2px 12px #0003}
+.gallery-main figcaption{pointer-events:none}
+html.gallery-is-open{overflow:hidden;overscroll-behavior:none}
+.lightbox{width:100%;height:100%;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;color:#f6f9fb;background:#10293c;overflow:hidden;overscroll-behavior:contain}
+.lightbox[open]{display:flex;flex-direction:column}
+.lightbox-top{flex:none;padding:max(.8rem,env(safe-area-inset-top)) max(1rem,env(safe-area-inset-right)) .8rem max(1rem,env(safe-area-inset-left));border-bottom:1px solid #668397;min-height:76px}
+.lightbox-top h2{font:600 clamp(1.1rem,2vw,1.5rem)/1.3 var(--sans);letter-spacing:0;max-width:calc(100% - 65px)}
+.lightbox-top h2:focus{outline:none}
+.lightbox .icon-button{flex:none;background:#183e59;border-color:#668397}
+.lightbox-body{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:1rem max(1rem,env(safe-area-inset-right)) max(1rem,env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left));scrollbar-gutter:stable}
+.lightbox-help{color:#d8e5ee;font-size:1rem;margin:0 auto 1rem;max-width:1440px}
+.lightbox-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;list-style:none;padding:0;margin:0 auto;max-width:1440px}
+.lightbox-grid li{min-width:0}
+.lightbox-grid button{display:flex;flex-direction:column;width:100%;border:1px solid #668397;border-radius:6px;padding:0;background:#183e59;color:#fff;overflow:hidden;text-align:left}
+.lightbox-grid button:hover{border-color:#fff;background:#224d69}
+.lightbox-grid img{width:100%;height:clamp(170px,21vw,330px);object-fit:contain;background:#081d2d}
+.lightbox-grid button span{display:block;padding:.5rem .7rem;font-size:.9rem;font-weight:650}
+.lightbox-slide{max-width:1500px;margin:0 auto}
+.lightbox-slide-tools{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.75rem}
+.lightbox-slide figure img{height:min(65dvh,900px);width:100%;object-fit:contain}
+.lightbox-slide figcaption{padding:.65rem 0;color:#e0ebf2;line-height:1.5}
+.lightbox-nav{padding-bottom:.2rem;gap:1rem}
+.lightbox .button{background:#183e59;border-color:#668397;color:white}
+.lightbox .button:hover{background:#285877}
+.lightbox button:focus-visible{outline:3px solid #ffd19e;outline-offset:3px}
+@media(max-width:800px){.lightbox-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.lightbox-grid img{height:clamp(160px,30vw,300px)}}
+@media(max-width:480px){.gallery-cover-hint{top:.6rem;right:.6rem;font-size:.8rem}.lightbox-top{padding-inline:.75rem;min-height:70px}.lightbox-body{padding-inline:.75rem}.lightbox-grid{gap:.6rem}.lightbox-grid img{height:clamp(140px,39vw,190px)}.lightbox-grid button span{padding:.4rem .5rem;font-size:.85rem}.lightbox-slide figure img{height:58dvh}.lightbox-slide-tools{gap:.5rem;flex-wrap:wrap}}
+
+.property-enquiry-received{display:none}.property-enquiry-received:target{display:block}

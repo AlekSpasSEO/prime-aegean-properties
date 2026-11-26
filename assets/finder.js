@@ -137,11 +137,10 @@ function countOf(value, singular, plural = singular + 's') {
 }
 
 function listingLine(result) {
-  const { property, different, unverified } = result;
+  const { property, different } = result;
   const ref = property.reference ? ' · Ref. ' + property.reference : '';
   const issues = [
-    ...(different.length ? ['Outside criteria: ' + different.join(', ')] : []),
-    ...(unverified.length ? ['To verify: ' + unverified.join(', ')] : [])
+    ...(different.length ? ['Outside criteria: ' + different.join(', ')] : [])
   ];
   return '• ' + (property.title || 'Property') + ref + (issues.length ? ' — ' + issues.join('. ') : '');
 }
@@ -165,7 +164,7 @@ export function formatProfile(criteria, results) {
     '',
     'Matches in the current inventory',
     ...(results.matches.length ? results.matches.map(listingLine) : ['None found']),
-    ...(results.near.length ? ['', 'Other listings and what to check', ...results.near.map(listingLine)] : [])
+    ...(results.near.length ? ['', 'Other listings to consider', ...results.near.map(listingLine)] : [])
   ].join('\n');
 }
 
@@ -422,7 +421,7 @@ function reason(list, label, values) {
 }
 
 function createResultCard(result) {
-  const { property, price, bedrooms, confirmed, different, unverified, nice } = result;
+  const { property, price, bedrooms, confirmed, different, nice } = result;
   const card = element('article', '', 'finder-result-card');
   const photoUrl = localUrl(property.photo);
 
@@ -458,7 +457,6 @@ function createResultCard(result) {
   const reasons = element('ul', '', 'finder-result-reasons');
   reason(reasons, 'Meets your criteria', confirmed);
   reason(reasons, 'Outside your criteria', different);
-  reason(reasons, 'Needs confirmation', unverified);
   reason(reasons, 'Nice to have', nice);
   if (reasons.childElementCount) body.append(reasons);
   card.append(body);
