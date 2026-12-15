@@ -315,6 +315,7 @@ if (filters) {
 const dialog = document.querySelector('.lightbox');
 if (dialog) {
   const photos = JSON.parse(document.querySelector('#photo-data').textContent);
+  const itemLabel = dialog.hasAttribute('data-renovation-previews') ? 'Preview' : 'Photo';
   const overview = dialog.querySelector('[data-gallery-overview]');
   const grid = dialog.querySelector('[data-gallery-grid]');
   const slide = dialog.querySelector('[data-gallery-slide]');
@@ -358,7 +359,7 @@ if (dialog) {
     image.src = photo.src;
     image.alt = photo.alt;
     caption.textContent = photo.alt;
-    counter.textContent = 'Photo '+(current+1)+' of '+photos.length;
+    counter.textContent = itemLabel+' '+(current+1)+' of '+photos.length;
     overview.hidden = true;
     slide.hidden = false;
     if (focus) allButton.focus();
@@ -383,14 +384,14 @@ if (dialog) {
       const button = document.createElement('button');
       button.type = 'button';
       button.dataset.gallerySelect = String(index);
-      button.setAttribute('aria-label','Enlarge photo '+(index+1)+' of '+photos.length+': '+photo.alt);
+      button.setAttribute('aria-label','Enlarge '+itemLabel.toLowerCase()+' '+(index+1)+' of '+photos.length+': '+photo.alt);
       const thumbnail = document.createElement('img');
       thumbnail.loading = 'lazy';
       thumbnail.decoding = 'async';
       thumbnail.alt = '';
       thumbnail.src = photo.src;
       const label = document.createElement('span');
-      label.textContent = 'Photo '+(index+1);
+      label.textContent = itemLabel+' '+(index+1);
       button.append(thumbnail,label);
       button.addEventListener('click',()=>show(index,true));
       item.append(button);
