@@ -1,60 +1,375 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://grspiti.com/</loc></url>
-<url><loc>https://grspiti.com/areas/</loc></url>
-<url><loc>https://grspiti.com/photo-credits/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-toumba-one-bedroom-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/kalamaria-nea-krini-furnished-one-bedroom-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/kalamaria-renovated-two-bedroom-ground-floor-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-botsari-one-bedroom-apartment-private-courtyard/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-botsari-ground-floor-studio/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-olympiados-park-facing-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-antigonidon-furnished-apartment-near-metro/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-egnatia-renovated-one-bedroom-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/agia-triada-three-bedroom-sea-view-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/possidi-three-bedroom-sea-view-maisonette/</loc></url>
-<url><loc>https://grspiti.com/properties/skala-fourkas-three-bedroom-garden-maisonette/</loc></url>
-<url><loc>https://grspiti.com/properties/moles-kalyves-six-bedroom-sea-view-house/</loc></url>
-<url><loc>https://grspiti.com/properties/afytos-two-bedroom-sea-view-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-monastiriou-furnished-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/nea-fokea-three-bedroom-maisonette/</loc></url>
-<url><loc>https://grspiti.com/properties/kallithea-six-apartment-boutique-hotel/</loc></url>
-<url><loc>https://grspiti.com/properties/nikiti-sea-view-villa-private-pool/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-ladadika-furnished-two-bedroom-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-tsimiski-furnished-one-bedroom-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-ioannis-dragoumi-five-apartment-floor/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-two-bedroom-apartment-square-view/</loc></url>
-<url><loc>https://grspiti.com/properties/chanioti-maisonette-private-use-garden/</loc></url>
-<url><loc>https://grspiti.com/properties/possidi-maisonette-private-garden/</loc></url>
-<url><loc>https://grspiti.com/properties/siviri-two-bedroom-apartment-near-sea/</loc></url>
-<url><loc>https://grspiti.com/properties/perea-three-level-detached-house-near-sea/</loc></url>
-<url><loc>https://grspiti.com/properties/aggelohori-stone-detached-house/</loc></url>
-<url><loc>https://grspiti.com/properties/kriopigi-sea-view-maisonette-roof-garden/</loc></url>
-<url><loc>https://grspiti.com/properties/pefkochori-sea-view-maisonette-500sqm-garden/</loc></url>
-<url><loc>https://grspiti.com/properties/pefkochori-maisonette-independent-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/pefkochori-sea-view-maisonette-450sqm-garden/</loc></url>
-<url><loc>https://grspiti.com/properties/pefkochori-five-bedroom-sea-view-maisonette/</loc></url>
-<url><loc>https://grspiti.com/properties/paliouri-sea-view-villa-near-xenia-beach/</loc></url>
-<url><loc>https://grspiti.com/properties/pefkochori-contemporary-villa-with-pool/</loc></url>
-<url><loc>https://grspiti.com/properties/paliouri-seven-bedroom-sea-view-villa/</loc></url>
-<url><loc>https://grspiti.com/properties/pefkochori-new-beachfront-maisonette/</loc></url>
-<url><loc>https://grspiti.com/properties/pefkochori-renovated-beachfront-maisonette/</loc></url>
-<url><loc>https://grspiti.com/properties/paliouri-seafront-villa-with-pool/</loc></url>
-<url><loc>https://grspiti.com/properties/krousou-sea-view-villa/</loc></url>
-<url><loc>https://grspiti.com/properties/paliouri-renovated-beachfront-villa/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-renovated-apartment-near-waterfront/</loc></url>
-<url><loc>https://grspiti.com/properties/hanioti-maisonette-with-pool/</loc></url>
-<url><loc>https://grspiti.com/properties/pefkochori-renovated-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-roman-forum-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-white-tower-studio/</loc></url>
-<url><loc>https://grspiti.com/properties/thessaloniki-kastra-apartment/</loc></url>
-<url><loc>https://grspiti.com/properties/perea-apartment-near-the-sea/</loc></url>
-<url><loc>https://grspiti.com/properties/halkidiki-two-level-maisonette-j1113/</loc></url>
-<url><loc>https://grspiti.com/properties/halkidiki-three-level-maisonette-d1112/</loc></url>
-<url><loc>https://grspiti.com/properties/kassandra-corner-maisonette/</loc></url>
-<url><loc>https://grspiti.com/blog/</loc></url>
-<url><loc>https://grspiti.com/blog/viewing-a-home-in-halkidiki/</loc></url>
-<url><loc>https://grspiti.com/blog/budgeting-for-property-in-greece/</loc></url>
-<url><loc>https://grspiti.com/blog/offer-and-property-checks-in-greece/</loc></url>
-<url><loc>https://grspiti.com/blog/closing-and-handover-in-greece/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://grspiti.com/</loc>
+  </url>
+  <url><loc>https://grspiti.com/search/</loc>
+  </url>
+  <url><loc>https://grspiti.com/areas/</loc>
+  </url>
+  <url><loc>https://grspiti.com/finder/</loc>
+  </url>
+  <url><loc>https://grspiti.com/photo-credits/</loc>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-toumba-one-bedroom-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/grg62269/living-room-renovation-preview.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/grg62269/kitchen-renovation-preview.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/grg62269/bedroom-renovation-preview.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/kalamaria-nea-krini-furnished-one-bedroom-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/zhs1111/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/zhs1111/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/zhs1111/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/zhs1111/balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/zhs1111/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/zhs1111/dining-and-living-area.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/kalamaria-renovated-two-bedroom-ground-floor-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang86-3798/room-and-balcony-door.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang86-3798/ground-floor-balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang86-3798/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang86-3798/empty-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang86-3798/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-botsari-one-bedroom-apartment-private-courtyard/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/dny2222/living-area-renovation-preview.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/dny2222/courtyard-renovation-preview.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/dny2222/bedroom-renovation-preview.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-botsari-ground-floor-studio/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/dny1111/living-area-renovation-preview.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-olympiados-park-facing-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1169/open-living-and-kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1169/living-room-and-window.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1169/dining-and-media-wall.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1169/double-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1169/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-antigonidon-furnished-apartment-near-metro/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1197/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1197/separate-kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1197/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1197/living-room-and-doorway.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1197/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1197/kitchen-and-bedroom-doorways.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-egnatia-renovated-one-bedroom-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1198/living-area-kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1198/seating-area.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1198/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1198/wardrobe-and-desk.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1198/shower.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2-1198/bathroom-vanity.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/agia-triada-three-bedroom-sea-view-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/dm2-1203/sea-view-balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/dm2-1203/building-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/dm2-1203/open-living-and-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/dm2-1203/dining-and-kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/dm2-1203/bedroom-balcony-doors.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/dm2-1203/bedroom-wardrobes.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/dm2-1203/shower-room.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/possidi-three-bedroom-sea-view-maisonette/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls979928/maisonette-and-garden.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls979928/sea-view-balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls979928/open-living-and-kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls979928/twin-room-sea-view.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls979928/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls979928/covered-entrance.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/skala-fourkas-three-bedroom-garden-maisonette/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2070152/garden-seating.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2070152/maisonette-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2070152/living-room-fireplace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2070152/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2070152/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2070152/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/moles-kalyves-six-bedroom-sea-view-house/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2554056/house-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2554056/terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2554056/living-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2554056/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2554056/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2554056/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2554056/garden.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls2554056/sea-view.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/afytos-two-bedroom-sea-view-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls1554927/covered-balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls1554927/kitchen-living.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls1554927/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls1554927/bedroom-balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls1554927/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls1554927/balcony-shutters.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ls1554927/sea-view.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-monastiriou-furnished-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/kos20340957/living-kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/kos20340957/balcony-view.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/kos20340957/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/kos20340957/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/kos20340957/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/kos20340957/balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/kos20340957/living-room.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/nea-fokea-three-bedroom-maisonette/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1797/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1797/kitchen-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1797/double-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1797/twin-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1797/bedroom-storage.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1797/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/kallithea-six-apartment-boutique-hotel/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1821/hotel-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1821/terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1821/kitchen-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1821/double-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1821/single-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1821/shower-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/vlr1821/garden-entrance.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/nikiti-sea-view-villa-private-pool/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang-91-2895/villa-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang-91-2895/private-pool.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang-91-2895/kitchen-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang-91-2895/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/ang-91-2895/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-ladadika-furnished-two-bedroom-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/d55007/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d55007/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d55007/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d55007/second-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d55007/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-tsimiski-furnished-one-bedroom-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/d026031/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d026031/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d026031/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d026031/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d026031/hall.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-ioannis-dragoumi-five-apartment-floor/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/240212/living-area.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/240212/kitchen-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/240212/sleeping-area.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/240212/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/240212/shower.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/240212/bedroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-two-bedroom-apartment-square-view/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/d10095/rooms-collage.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d10095/square-view.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d10095/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/chanioti-maisonette-private-use-garden/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/110200/garden-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110200/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110200/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110200/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110200/second-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110200/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/possidi-maisonette-private-garden/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/110400/garden-terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110400/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110400/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110400/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110400/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/110400/terrace.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/siviri-two-bedroom-apartment-near-sea/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/d7150/living-kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d7150/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d7150/second-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d7150/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d7150/balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d7150/grounds.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/perea-three-level-detached-house-near-sea/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/a270603/exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a270603/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a270603/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a270603/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a270603/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a270603/patio.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/aggelohori-stone-detached-house/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/a150600/exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a150600/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a150600/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a150600/kitchen-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a150600/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/a150600/staircase.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/kriopigi-sea-view-maisonette-roof-garden/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/l134250/exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l134250/garden-terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l134250/roof-terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l134250/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l134250/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l134250/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/pefkochori-sea-view-maisonette-500sqm-garden/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/23993/house-and-garden.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/23993/sea-view-terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/23993/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/23993/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/23993/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/pefkochori-maisonette-independent-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/l28069/maisonette-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l28069/view-toward-sea.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l28069/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l28069/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l28069/living-and-kitchen.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/pefkochori-sea-view-maisonette-450sqm-garden/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/l26863/terrace-and-garden.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l26863/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l26863/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l26863/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l26863/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l26863/sea-view.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/pefkochori-five-bedroom-sea-view-maisonette/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/l11560/maisonette-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l11560/sea-view-balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l11560/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l11560/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l11560/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/l11560/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/paliouri-sea-view-villa-near-xenia-beach/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/jl135/villa-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/jl135/living-and-kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/jl135/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/jl135/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/pefkochori-contemporary-villa-with-pool/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/j185550/villa-and-pool.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j185550/pool-terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j185550/outdoor-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j185550/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j185550/bathroom-and-sitting-area.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/paliouri-seven-bedroom-sea-view-villa/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/j5305000/villa-and-pool.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j5305000/sea-view-terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j5305000/living-and-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j5305000/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j5305000/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j5305000/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/pefkochori-new-beachfront-maisonette/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/j110/pool-and-sea.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j110/living-and-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j110/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j110/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j110/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/pefkochori-renovated-beachfront-maisonette/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/jm130/maisonette-and-pool.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/jm130/terrace-and-sea.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/jm130/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/jm130/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/jm130/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/paliouri-seafront-villa-with-pool/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/j14060/villa-and-pool.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j14060/sea-view-terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j14060/living-and-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j14060/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j14060/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j14060/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/krousou-sea-view-villa/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/j420120/villa-exterior.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j420120/garden-and-terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j420120/covered-pool-terrace.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j420120/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j420120/kitchen.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/paliouri-renovated-beachfront-villa/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/j2008180/seafront-pool.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j2008180/sea-view-veranda.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j2008180/living-and-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j2008180/bedroom-and-balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j2008180/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j2008180/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-renovated-apartment-near-waterfront/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/as2122/dining-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/as2122/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/as2122/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/as2122/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/as2122/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/as2122/building-lift.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/hanioti-maisonette-with-pool/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/n1115/private-pool.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/n1115/outdoor-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/n1115/living-and-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/n1115/covered-balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/n1115/double-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/n1115/shower-room.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/pefkochori-renovated-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/j1114/kitchen-and-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j1114/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j1114/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j1114/bathroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/j1114/entrance.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-roman-forum-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/2114/living-room.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/2114/kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/2114/bedroom-dressing.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/2114/bedroom-storage.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/2114/bathroom-laundry.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-white-tower-studio/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2112/studio-bed.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2112/studio-other-angle.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2112/kitchenette.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2112/shower-room.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/thessaloniki-kastra-apartment/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2111/living-and-kitchen.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2111/kitchen-counter.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2111/bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/d2111/bathroom.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/perea-apartment-near-the-sea/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/0111/kitchen-and-dining.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/properties/halkidiki-two-level-maisonette-j1113/</loc>
+  </url>
+  <url><loc>https://grspiti.com/properties/halkidiki-three-level-maisonette-d1112/</loc>
+  </url>
+  <url><loc>https://grspiti.com/properties/kassandra-corner-maisonette/</loc>
+    <image:image><image:loc>https://grspiti.com/assets/property/balcony-outlook.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/garden-patio.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/living-and-dining.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/kitchen-to-garden.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/garden-side-seating.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/bedroom-balcony.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/single-bedroom.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/bathroom-laundry.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/timber-staircase.jpg?v=8</image:loc></image:image>
+    <image:image><image:loc>https://grspiti.com/assets/property/kitchen-and-seating.jpg?v=8</image:loc></image:image>
+  </url>
+  <url><loc>https://grspiti.com/blog/</loc>
+  </url>
+  <url><loc>https://grspiti.com/blog/viewing-a-home-in-halkidiki/</loc>
+  </url>
+  <url><loc>https://grspiti.com/blog/budgeting-for-property-in-greece/</loc>
+  </url>
+  <url><loc>https://grspiti.com/blog/offer-and-property-checks-in-greece/</loc>
+  </url>
+  <url><loc>https://grspiti.com/blog/closing-and-handover-in-greece/</loc>
+  </url>
 </urlset>
